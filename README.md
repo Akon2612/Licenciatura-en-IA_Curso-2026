@@ -1,1 +1,0 @@
-# Licenciatura-en-IA_Curso-2026
