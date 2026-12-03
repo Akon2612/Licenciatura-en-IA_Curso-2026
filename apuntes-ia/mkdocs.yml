@@ -1,7 +1,7 @@
 site_name: Apuntes IA
 site_description: Notas, ejercicios y tareas de la licenciatura en Inteligencia Artificial
 # CAMBIA "TU-USUARIO" por tu usuario (o el de la organización) de GitHub
-site_url: https://TU-USUARIO.github.io/apuntes-ia/
+site_url: https://alon.github.io/apuntes-ia/
 repo_url: https://github.com/TU-USUARIO/apuntes-ia
 repo_name: TU-USUARIO/apuntes-ia
 edit_uri: edit/main/docs/
