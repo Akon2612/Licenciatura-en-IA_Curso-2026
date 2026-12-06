@@ -1,9 +1,9 @@
 site_name: Apuntes IA
 site_description: Notas, ejercicios y tareas de la licenciatura en Inteligencia Artificial
 # CAMBIA "TU-USUARIO" por tu usuario (o el de la organización) de GitHub
-site_url: https://alon.github.io/apuntes-ia/
-repo_url: https://github.com/alon/apuntes-ia
-repo_name: alon/apuntes-ia
+site_url: https://akon2612.github.io/Licenciatura-en-IA_Curso-2026/
+repo_url: https://github.com/Akon2612/Licenciatura-en-IA_Curso-2026
+repo_name: Akon2612/Licenciatura-en-IA_Curso-2026
 edit_uri: edit/main/docs/
 
 theme:
